@@ -1,1 +1,1 @@
-{"root":["./src/index.ts"],"version":"6.0.3"}
+{"root":["./src/broadcastchart.ts","./src/livechat.ts"],"version":"6.0.3"}

@@ -20,4 +20,4 @@ wss.on("connection", (socket) => {
         // }
     });
 });
-//# sourceMappingURL=index.js.map
+//# sourceMappingURL=broadcastChart.js.map
